@@ -1,0 +1,98 @@
+.contenedor{
+    background-color: yellow;
+    width: 500px;
+    height: 500px;
+    padding: 10px;
+    position: relative;
+    border-radius: 50%; /* Cara redonda */
+    margin: auto;
+    border: 3px solid black;
+}
+
+/* Nariz roja */
+.c1{
+    background-color: red;
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    top: 220px;
+    left: 210px;
+    border-radius: 50%;
+}
+
+/* Mejilla izquierda */
+.c2{
+    background-color: pink;
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    top: 260px;
+    left: 120px;
+    border-radius: 50%;
+}
+
+/* Mejilla derecha */
+.c3{
+    background-color: pink;
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    top: 260px;
+    left: 320px;
+    border-radius: 50%;
+}
+
+/* Sombrero naranja */
+.c4{
+    background-color: orange;
+    width: 200px;
+    height: 80px;
+    position: absolute;
+    top: 20px;
+    left: 150px;
+    border-radius: 100px 100px 0 0;
+}
+
+/* Ojo izquierdo */
+.d1{
+    background-color: black;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 130px;
+    left: 160px;
+    border-radius: 50%;
+}
+
+/* Ojo derecho */
+.d2{
+    background-color: black;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 130px;
+    left: 290px;
+    border-radius: 50%;
+}
+
+/* Boca (sonrisa) */
+.d3{
+    background-color: black;
+    width: 200px;
+    height: 100px;
+    position: absolute;
+    top: 340px;
+    left: 150px;
+    border-radius: 0 0 100px 100px;
+}
+
+/* Lengua dentro de la boca */
+.d4{
+    background-color: red;
+    width: 100px;
+    height: 40px;
+    position: absolute;
+    top: 380px;
+    left: 200px;
+    border-radius: 50%;
+}
